@@ -20,7 +20,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         playerInput = InputSystem.actions.FindAction("Move");
-        attackInput = InputSystem.actions.FindAction("Attack");
+        attackInput = InputSystem.actions.FindAction("Down");
 
         // 入力を有効にする
         InputActions.FindActionMap("Player").Enable();
